@@ -7,6 +7,7 @@ internal class Material()
     public string Category { get; set; } = "";
     public string Description { get; set; } = "";
     
+    public List<Loan> Loan { get; set; } = new();
     
 };
 
