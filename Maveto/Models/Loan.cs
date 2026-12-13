@@ -9,6 +9,9 @@ internal class Loan
 
     public Person Person { get; set; } = null!;
     public Guid PersonId { get; set; }
+    
+    public int MaterialId { get; set; }
+    public Material Material { get; set; } = null!;
 
 
 }
