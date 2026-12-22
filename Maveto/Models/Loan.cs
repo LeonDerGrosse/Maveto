@@ -7,8 +7,8 @@ internal class Loan
     public DateTime LoanStartDate { get; set; }
     public DateTime LoanEndDate { get; set; }
 
-    public Person Person { get; set; } = null!;
     public Guid PersonId { get; set; }
+    public Person Person { get; set; } = null!;
     
     public int MaterialId { get; set; }
     public Material Material { get; set; } = null!;
